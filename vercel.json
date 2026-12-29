@@ -10,6 +10,256 @@
   ],
   "redirects": [
     {
+      "source": "/como-abrir-cnpj-gratuito-passo-a-passo",
+      "destination": "/como-abrir-mei",
+      "statusCode": 308
+    },
+    {
+      "source": "/como-abrir-cnpj-gratuito-passo-a-passo/",
+      "destination": "/como-abrir-mei",
+      "statusCode": 308
+    },
+    {
+      "source": "/10-ideias-de-renda-extra-2025",
+      "destination": "/renda-extra",
+      "statusCode": 308
+    },
+    {
+      "source": "/10-ideias-de-renda-extra-2025/",
+      "destination": "/renda-extra",
+      "statusCode": 308
+    },
+    {
+      "source": "/financas-pessoais-para-iniciantes",
+      "destination": "/financas-pessoais",
+      "statusCode": 308
+    },
+    {
+      "source": "/financas-pessoais-para-iniciantes/",
+      "destination": "/financas-pessoais",
+      "statusCode": 308
+    },
+    {
+      "source": "/como-sair-das-dividas-ganhando-pouco",
+      "destination": "/como-sair-das-dividas",
+      "statusCode": 308
+    },
+    {
+      "source": "/como-sair-das-dividas-ganhando-pouco/",
+      "destination": "/como-sair-das-dividas",
+      "statusCode": 308
+    },
+    {
+      "source": "/renda-extra-urgente-2025",
+      "destination": "/renda-extra",
+      "statusCode": 308
+    },
+    {
+      "source": "/renda-extra-urgente-2025/",
+      "destination": "/renda-extra",
+      "statusCode": 308
+    },
+    {
+      "source": "/autor/senna",
+      "destination": "/sobre",
+      "statusCode": 308
+    },
+    {
+      "source": "/autor/senna/",
+      "destination": "/sobre",
+      "statusCode": 308
+    },
+    {
+      "source": "/categoria/negocios",
+      "destination": "/empreendedorismo-digital",
+      "statusCode": 308
+    },
+    {
+      "source": "/categoria/negocios/",
+      "destination": "/empreendedorismo-digital",
+      "statusCode": 308
+    },
+    {
+      "source": "/categoria/empreendedorismo",
+      "destination": "/empreendedorismo-digital",
+      "statusCode": 308
+    },
+    {
+      "source": "/categoria/empreendedorismo/",
+      "destination": "/empreendedorismo-digital",
+      "statusCode": 308
+    },
+    {
+      "source": "/categoria/financas-pessoais",
+      "destination": "/financas-pessoais",
+      "statusCode": 308
+    },
+    {
+      "source": "/categoria/financas-pessoais/",
+      "destination": "/financas-pessoais",
+      "statusCode": 308
+    },
+    {
+      "source": "/categoria/renda-extra",
+      "destination": "/renda-extra",
+      "statusCode": 308
+    },
+    {
+      "source": "/categoria/renda-extra/",
+      "destination": "/renda-extra",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/mei",
+      "destination": "/como-abrir-mei",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/mei/",
+      "destination": "/como-abrir-mei",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/cnpj",
+      "destination": "/como-abrir-mei",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/cnpj/",
+      "destination": "/como-abrir-mei",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/empreendedorismo",
+      "destination": "/empreendedorismo-digital",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/empreendedorismo/",
+      "destination": "/empreendedorismo-digital",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/financas",
+      "destination": "/financas-pessoais",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/financas/",
+      "destination": "/financas-pessoais",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/planejamento-financeiro",
+      "destination": "/financas-pessoais",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/planejamento-financeiro/",
+      "destination": "/financas-pessoais",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/renda-extra",
+      "destination": "/renda-extra",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/renda-extra/",
+      "destination": "/renda-extra",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/investimento",
+      "destination": "/categoria/investimentos",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/investimento/",
+      "destination": "/categoria/investimentos",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/negocios-lucrativos",
+      "destination": "/negocios-lucrativos-pouco-investimento",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/negocios-lucrativos/",
+      "destination": "/negocios-lucrativos-pouco-investimento",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/negocios",
+      "destination": "/empreendedorismo-digital",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/negocios/",
+      "destination": "/empreendedorismo-digital",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/investimentos",
+      "destination": "/categoria/investimentos",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/investimentos/",
+      "destination": "/categoria/investimentos",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/renda-passiva",
+      "destination": "/renda-extra",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/renda-passiva/",
+      "destination": "/renda-extra",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/diversificacao",
+      "destination": "/categoria/investimentos",
+      "statusCode": 308
+    },
+    {
+      "source": "/tag/diversificacao/",
+      "destination": "/categoria/investimentos",
+      "statusCode": 308
+    },
+    {
+      "source": "/feed",
+      "destination": "/rss.xml",
+      "statusCode": 308
+    },
+    {
+      "source": "/feed/",
+      "destination": "/rss.xml",
+      "statusCode": 308
+    },
+    {
+      "source": "/sitemap_index.xml",
+      "destination": "/sitemap-index.xml",
+      "statusCode": 308
+    },
+    {
+      "source": "/post-sitemap.xml",
+      "destination": "/sitemap-index.xml",
+      "statusCode": 308
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/sitemap-index.xml",
+      "statusCode": 308
+    },
+    {
+      "source": "/wp-content/uploads/2026/02/cropped-hotmoney-favicon-180x180.png",
+      "destination": "/favicon.ico",
+      "statusCode": 308
+    },
+    {
       "source": "/como-monetizar-um-hobby-guia-completo(/)?",
       "destination": "/como-monetizar-um-hobby",
       "statusCode": 308

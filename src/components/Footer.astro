@@ -1,4 +1,5 @@
 ---
+const measurementEnabled = Boolean(import.meta.env.PUBLIC_GTM_ID);
 const year = new Date().getFullYear();
 
 const footerNav = [
@@ -47,6 +48,13 @@ const institutionalNav = [
     <p class="footer__copy">
       &copy; {year} Hotmoney. Todos os direitos reservados.
       <a href="/rss.xml" class="footer__rss">RSS</a>
+      {
+        measurementEnabled && (
+          <a href="/politica-de-cookies" class="footer__rss" data-consent-open>
+            Preferências de cookies
+          </a>
+        )
+      }
     </p>
   </div>
 </footer>

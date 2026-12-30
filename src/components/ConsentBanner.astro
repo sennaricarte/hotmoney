@@ -1,0 +1,236 @@
+---
+/**
+ * Medição com consentimento LGPD, padrão dos sites do Senna.
+ *
+ * Sem PUBLIC_GTM_ID definida no ambiente, este componente não renderiza
+ * nada: sem banner, sem GTM, sem cookies de medição. Medição inativa.
+ * Na Vercel, a variável precisa estar em Production e Preview, e vale
+ * um build novo depois de defini-la: build anterior não a enxerga.
+ *
+ * Com a variável definida:
+ * - Consent Mode v2 nasce negado para publicidade e analytics.
+ * - O GTM só é carregado depois do aceite guardado no navegador.
+ * - Recusar não carrega nada e não prejudica a leitura.
+ * - A escolha pode ser revista pelo link "Preferências de cookies" no rodapé.
+ * - Cliques em links externos e de afiliado viram eventos no dataLayer,
+ *   somente com consentimento aceito.
+ */
+const gtmId = import.meta.env.PUBLIC_GTM_ID;
+---
+
+{
+  gtmId && (
+    <>
+      <div
+        id="consent-banner"
+        class="consent-banner"
+        role="region"
+        aria-label="Consentimento de cookies"
+        hidden
+      >
+        <div class="consent-banner__inner">
+          <p class="consent-banner__text">
+            Usamos cookies de medição de audiência para entender quais conteúdos ajudam mais.
+            Eles só são ativados se você aceitar. Saiba mais na{' '}
+            <a href="/politica-de-cookies">Política de Cookies</a> e na{' '}
+            <a href="/politica-de-privacidade">Política de Privacidade</a>.
+          </p>
+          <div class="consent-banner__actions">
+            <button type="button" id="consent-reject" class="consent-banner__button">
+              Recusar
+            </button>
+            <button
+              type="button"
+              id="consent-accept"
+              class="consent-banner__button consent-banner__button--accept"
+            >
+              Aceitar
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <script is:inline define:vars={{ gtmId }}>
+        (function () {
+          var STORAGE_KEY = 'hotmoney-consent';
+          var banner = document.getElementById('consent-banner');
+          var loaded = false;
+          var granted = false;
+
+          window.dataLayer = window.dataLayer || [];
+          function gtag() {
+            window.dataLayer.push(arguments);
+          }
+          window.gtag = window.gtag || gtag;
+
+          // Consent Mode v2: tudo negado até o aceite.
+          gtag('consent', 'default', {
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied',
+            analytics_storage: 'denied',
+            wait_for_update: 500,
+          });
+
+          function loadGtm() {
+            if (loaded) return;
+            loaded = true;
+            window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+            var script = document.createElement('script');
+            script.async = true;
+            script.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(gtmId);
+            document.head.appendChild(script);
+          }
+
+          function applyConsent(choice) {
+            granted = choice === 'granted';
+            gtag('consent', 'update', {
+              ad_storage: 'denied',
+              ad_user_data: 'denied',
+              ad_personalization: 'denied',
+              analytics_storage: granted ? 'granted' : 'denied',
+            });
+            if (granted) loadGtm();
+          }
+
+          function readChoice() {
+            try {
+              return window.localStorage.getItem(STORAGE_KEY);
+            } catch (e) {
+              return null;
+            }
+          }
+
+          function saveChoice(choice) {
+            try {
+              window.localStorage.setItem(STORAGE_KEY, choice);
+            } catch (e) {
+              // Sem armazenamento, a escolha vale só para esta página.
+            }
+          }
+
+          function showBanner() {
+            if (banner) banner.hidden = false;
+          }
+
+          function hideBanner() {
+            if (banner) banner.hidden = true;
+          }
+
+          var choice = readChoice();
+          if (choice === 'granted' || choice === 'denied') {
+            applyConsent(choice);
+          } else {
+            showBanner();
+          }
+
+          var accept = document.getElementById('consent-accept');
+          var reject = document.getElementById('consent-reject');
+          if (accept) {
+            accept.addEventListener('click', function () {
+              saveChoice('granted');
+              applyConsent('granted');
+              hideBanner();
+            });
+          }
+          if (reject) {
+            reject.addEventListener('click', function () {
+              saveChoice('denied');
+              applyConsent('denied');
+              hideBanner();
+            });
+          }
+
+          // Reabrir as preferências pelo rodapé, para revogar ou aceitar depois.
+          document.querySelectorAll('[data-consent-open]').forEach(function (el) {
+            el.addEventListener('click', function (event) {
+              event.preventDefault();
+              showBanner();
+            });
+          });
+
+          // Eventos de clique, só com consentimento aceito.
+          document.addEventListener(
+            'click',
+            function (event) {
+              if (!granted) return;
+              var link = event.target.closest ? event.target.closest('a[href]') : null;
+              if (!link) return;
+              var url;
+              try {
+                url = new URL(link.href, window.location.href);
+              } catch (e) {
+                return;
+              }
+              if (url.hostname === window.location.hostname) return;
+              var rel = (link.getAttribute('rel') || '').toLowerCase();
+              var isAffiliate =
+                rel.indexOf('sponsored') !== -1 || url.hostname === 'go.hotmart.com';
+              window.dataLayer.push({
+                event: isAffiliate ? 'clique_afiliado' : 'clique_externo',
+                link_url: url.href,
+                link_text: (link.textContent || '').trim().slice(0, 100),
+                page_path: window.location.pathname,
+              });
+            },
+            true
+          );
+        })();
+      </script>
+
+      <style>
+        .consent-banner {
+          position: fixed;
+          inset-inline: 0;
+          bottom: 0;
+          z-index: 50;
+          background: var(--color-surface);
+          border-top: 1px solid var(--color-border);
+          box-shadow: 0 -4px 24px rgb(28 25 23 / 0.08);
+        }
+
+        .consent-banner__inner {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: var(--space-4) var(--space-6);
+          max-width: 72rem;
+          margin-inline: auto;
+          padding: var(--space-4) var(--space-5);
+        }
+
+        .consent-banner__text {
+          flex: 1 1 20rem;
+          font-size: var(--text-sm);
+          color: var(--color-text-muted);
+        }
+
+        .consent-banner__actions {
+          display: flex;
+          gap: var(--space-3);
+        }
+
+        .consent-banner__button {
+          padding: var(--space-2) var(--space-5);
+          border: 1px solid var(--color-border);
+          border-radius: 999px;
+          background: var(--color-surface);
+          color: var(--color-text);
+          font-weight: 600;
+          cursor: pointer;
+        }
+
+        .consent-banner__button--accept {
+          border-color: var(--color-brand);
+          background: var(--color-brand);
+          color: #ffffff;
+        }
+
+        .consent-banner__button:focus-visible {
+          outline: 2px solid var(--color-brand-text);
+          outline-offset: 2px;
+        }
+      </style>
+    </>
+  )
+}

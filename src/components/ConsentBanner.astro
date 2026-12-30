@@ -4,6 +4,8 @@
  *
  * Sem PUBLIC_GTM_ID definida no ambiente, este componente não renderiza
  * nada: sem banner, sem GTM, sem cookies de medição. Medição inativa.
+ * Na Vercel, a variável precisa estar em Production e Preview, e vale
+ * um build novo depois de defini-la: build anterior não a enxerga.
  *
  * Com a variável definida:
  * - Consent Mode v2 nasce negado para publicidade e analytics.

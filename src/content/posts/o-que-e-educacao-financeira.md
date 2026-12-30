@@ -1,5 +1,6 @@
 ---
 title: "O que é educação financeira e por que você precisa dela"
+seoTitle: \"O que é educação financeira e por que importa"
 description: "Você já parou para pensar em como suas decisões financeiras afetam sua vida?"
 pubDate: 2025-12-26
 cover: ../../assets/posts/o-que-e-educacao-financeira/cover.jpg

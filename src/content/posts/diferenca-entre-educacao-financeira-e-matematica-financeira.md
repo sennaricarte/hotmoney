@@ -1,5 +1,6 @@
 ---
 title: "Qual a Diferença Entre Educação Financeira e Matemática Financeira"
+seoTitle: \"Educação financeira x matemática financeira"
 description: "Você já parou para pensar na diferença entre educação financeira e matemática financeira?"
 pubDate: 2025-12-16
 cover: ../../assets/posts/diferenca-entre-educacao-financeira-e-matematica-financeira/cover.jpg

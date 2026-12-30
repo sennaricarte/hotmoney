@@ -23,6 +23,8 @@ interface Props {
   breadcrumbs?: BreadcrumbItem[];
   /** Quando true, adiciona meta robots noindex,nofollow. */
   noindex?: boolean;
+  /** Meta robots explícita, por exemplo "noindex, follow". Tem prioridade sobre noindex. */
+  robots?: string;
   /** Quando true, o conteúdo pode ser indexado pelo Pagefind (posts). */
   searchIndex?: boolean;
 }
@@ -37,6 +39,7 @@ const {
   article,
   breadcrumbs,
   noindex = false,
+  robots,
   searchIndex = false,
 } = Astro.props;
 
@@ -77,6 +80,7 @@ const organizationJsonLd = getOrganizationJsonLd(Astro.site!);
       article={article}
       breadcrumbs={breadcrumbs}
       noindex={noindex}
+      robots={robots}
     />
     <slot name="head" />
   </head>

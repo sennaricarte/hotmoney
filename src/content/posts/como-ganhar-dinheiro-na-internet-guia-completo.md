@@ -1,5 +1,6 @@
 ---
 title: "Como Ganhar Dinheiro na Internet: O Guia Definitivo do HotMoney"
+seoTitle: \"Como ganhar dinheiro na internet: guia prático"
 description: "Seja bem-vindo ao HotMoney.blog.br! Eu sou Julio Mesquita e, se você chegou até aqui, provavelmente está buscando uma forma de transformar a internet em..."
 pubDate: 2026-05-08
 cover: ../../assets/posts/como-ganhar-dinheiro-na-internet-guia-completo/cover.jpg

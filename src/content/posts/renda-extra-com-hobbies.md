@@ -1,5 +1,6 @@
 ---
 title: "Renda Extra com Hobbies: Ganhe Dinheiro Fazendo o que Você Ama"
+seoTitle: \"Renda extra com hobbies: ideias para começar"
 description: "Você já parou para pensar que os seus hobbies podem se transformar em uma fonte de renda extra?"
 pubDate: 2025-10-15
 cover: ../../assets/posts/renda-extra-com-hobbies/cover.jpg

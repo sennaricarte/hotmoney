@@ -1,5 +1,6 @@
 ---
 title: "Melhores Aplicativos de Cashback: Guia Completo para Você Fazer Seu Dinheiro Voltar para o Bolso"
+seoTitle: \"Melhores aplicativos de cashback: guia completo"
 description: "Olá, futuro detentor da sua liberdade financeira!"
 pubDate: 2026-01-26
 cover: ../../assets/posts/melhores-aplicativos-de-cashback/cover.jpg

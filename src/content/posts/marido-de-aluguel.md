@@ -1,5 +1,6 @@
 ---
 title: "Marido de Aluguel 2.0: Como Ganhar R$ 3.000 ou Mais por Mês Fazendo Desentupimentos Simples em Casa"
+seoTitle: \"Marido de aluguel: como começar e quanto cobrar"
 description: "Você já pensou em como um simples trabalho de desentupimento pode transformar sua vida financeira?"
 pubDate: 2026-01-13
 cover: ../../assets/posts/marido-de-aluguel/cover.jpg

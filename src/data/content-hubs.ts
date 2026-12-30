@@ -54,9 +54,11 @@ export const CONTENT_HUBS: ContentHub[] = [
 ];
 
 /** Pilares excluídos do sitemap (noindex até ter 3+ spokes). */
-export const SITEMAP_EXCLUDED_PATHS = new Set(
-  CONTENT_HUBS.filter((hub) => hub.noindex).map((hub) => hub.path),
-);
+export const SITEMAP_EXCLUDED_PATHS = new Set([
+  ...CONTENT_HUBS.filter((hub) => hub.noindex).map((hub) => hub.path),
+  // Página de busca: noindex, follow, fora do sitemap.
+  '/busca',
+]);
 
 export function getHubForPost(postId: string): ContentHub | undefined {
   return CONTENT_HUBS.find((hub) => hub.spokes.has(postId));

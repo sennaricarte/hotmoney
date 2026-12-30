@@ -1,5 +1,6 @@
 ---
 title: "Renda Extra com Apps: Guia Completo para Faturar no Celular"
+seoTitle: \"Renda extra com aplicativos pelo celular"
 description: "Quem nunca sonhou em transformar o tempo gasto no celular em dinheiro?"
 pubDate: 2026-06-08
 cover: ../../assets/posts/renda-extra-com-aplicativos-guia-completo/cover.jpg

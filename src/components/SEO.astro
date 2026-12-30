@@ -19,6 +19,7 @@ interface Props {
   };
   breadcrumbs?: BreadcrumbItem[];
   noindex?: boolean;
+  robots?: string;
 }
 
 const {
@@ -31,6 +32,7 @@ const {
   article,
   breadcrumbs,
   noindex = false,
+  robots,
 } = Astro.props;
 
 const siteName = 'Hotmoney';
@@ -78,7 +80,7 @@ const breadcrumbJsonLd = breadcrumbs?.length ? getBreadcrumbSchema(breadcrumbs) 
 <title>{fullTitle}</title>
 <meta name="description" content={cleanDescription} />
 <link rel="canonical" href={canonical} />
-{noindex && <meta name="robots" content="noindex, nofollow" />}
+{robots ? <meta name="robots" content={robots} /> : noindex && <meta name="robots" content="noindex, nofollow" />}
 
 <meta property="og:type" content={type} />
 <meta property="og:site_name" content={siteName} />

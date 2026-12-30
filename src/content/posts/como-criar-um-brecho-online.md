@@ -1,5 +1,6 @@
 ---
 title: "Como Criar um Brechó Online e Faturar com Roupas Usadas"
+seoTitle: \"Como criar um brechó online e vender roupas"
 description: "Você já pensou em transformar aquelas roupas que não usa mais em uma fonte de renda?"
 pubDate: 2025-09-22
 cover: ../../assets/posts/como-criar-um-brecho-online/cover.jpg

@@ -1,5 +1,6 @@
 ---
 title: "Como Surgiu a Educação Financeira e sua Importância na Sociedade Moderna"
+seoTitle: \"Como surgiu a educação financeira"
 description: "Você já parou para pensar em como a educação financeira pode transformar vidas?"
 pubDate: 2025-12-09
 cover: ../../assets/posts/como-surgiu-a-educacao-financeira/cover.jpg

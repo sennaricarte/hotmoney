@@ -5,7 +5,7 @@ description: "Abrir MEI em 2027 é grátis no Portal do Empreendedor. Veja docum
 pubDate: 2026-06-12
 updatedDate: 2026-12-30
 cover: ../../assets/posts/como-abrir-mei/cover.jpg
-coverAlt: "Empreendedor formalizando MEI no notebook com documentos e certificado digital - HotMoney"
+coverAlt: "Banca de frutas em feira livre de São Paulo com placa Aceitamos vários cartões - HotMoney"
 category: internet
 draft: false
 ---

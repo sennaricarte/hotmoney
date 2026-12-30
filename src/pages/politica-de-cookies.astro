@@ -1,12 +1,12 @@
 ---
 import LegalLayout from '../layouts/LegalLayout.astro';
 
-const lastUpdated = new Date('2026-06-11');
+const lastUpdated = new Date('2026-12-30');
 ---
 
 <LegalLayout
   title="Política de Cookies"
-  description="Entenda como o Hotmoney utiliza cookies. No momento, o blog não emprega cookies próprios, de terceiros, analytics nem publicidade."
+  description="Entenda como o Hotmoney utiliza cookies. A medição de audiência só é ativada com o seu consentimento, e recusar não prejudica a leitura."
   lastUpdated={lastUpdated}
 >
   <p>
@@ -22,20 +22,24 @@ const lastUpdated = new Date('2026-06-11');
     tecnologias de rastreamento comuns em sites.
   </p>
 
-  <h2>2. Situação atual do Hotmoney</h2>
+  <h2>2. Medição de audiência somente com consentimento</h2>
   <p>
-    Na configuração atual do site, o Hotmoney <strong>não utiliza</strong>:
+    O Hotmoney mede a audiência com o Google Tag Manager e o Google Analytics 4, para saber
+    quais conteúdos são lidos e onde os leitores clicam. Essa medição
+    <strong>só é ativada depois do seu aceite</strong> no banner de consentimento. Antes do
+    aceite, e também se você recusar, nenhum script de medição é carregado e nenhum cookie de
+    analytics é gravado no seu navegador.
   </p>
-  <ul>
-    <li>cookies próprios (first-party);</li>
-    <li>cookies de terceiros;</li>
-    <li>ferramentas de analytics (como Google Analytics, Plausible ou similares);</li>
-    <li>redes de publicidade ou pixels de remarketing;</li>
-    <li>widgets de redes sociais que depositem cookies no seu dispositivo.</li>
-  </ul>
+  <p>Com o aceite, podem ser gravados cookies de medição do Google, como os da família
+    <code>_ga</code>, usados para distinguir visitas e gerar estatísticas agregadas de leitura.
+    Não usamos cookies de publicidade, pixels de remarketing nem widgets de redes sociais que
+    depositem cookies no seu dispositivo.
+  </p>
   <p>
-    O blog é entregue como páginas estáticas, sem scripts de rastreamento no cliente para fins
-    de medição ou marketing. A navegação no site não depende de aceite de banner de cookies.
+    Recusar não prejudica a leitura: todo o conteúdo continua disponível. A sua escolha fica
+    guardada no navegador e pode ser revista a qualquer momento pelo link
+    "Preferências de cookies" no rodapé do site. Ao revogar, a medição deixa de ser carregada
+    nas páginas seguintes.
   </p>
 
   <h2>3. Cookies estritamente técnicos da hospedagem</h2>
@@ -59,17 +63,16 @@ const lastUpdated = new Date('2026-06-11');
 
   <h2>5. Como gerenciar cookies no navegador</h2>
   <p>
-    Mesmo sem cookies definidos pelo Hotmoney, você pode configurar seu navegador para bloquear,
+    Além da escolha no banner, você pode configurar seu navegador para bloquear,
     apagar ou alertar sobre cookies em geral. As opções costumam estar em Configurações →
     Privacidade ou equivalente. O bloqueio total pode afetar o funcionamento de outros sites.
   </p>
 
   <h2>6. Alterações nesta política</h2>
   <p>
-    Se no futuro adicionarmos ferramentas de análise de audiência, publicidade, formulários ou
-    qualquer serviço que utilize cookies, esta política será atualizada antes ou no momento da
-    mudança, com descrição clara das categorias de cookies, finalidades, prazos de retenção e,
-    quando exigido por lei, mecanismo de consentimento.
+    Se adicionarmos publicidade, formulários ou qualquer outro serviço que utilize cookies,
+    esta política será atualizada antes ou no momento da mudança, com descrição clara das
+    categorias de cookies, finalidades e prazos de retenção.
   </p>
   <p>
     A data da versão vigente aparece no topo desta página. Alterações relevantes podem também ser
@@ -83,5 +86,5 @@ const lastUpdated = new Date('2026-06-11');
   </p>
 
   <h2>8. Vigência</h2>
-  <p>Esta Política de Cookies entra em vigor em <strong>11 de junho de 2026</strong>.</p>
+  <p>Esta Política de Cookies entra em vigor em <strong>30 de dezembro de 2026</strong>.</p>
 </LegalLayout>

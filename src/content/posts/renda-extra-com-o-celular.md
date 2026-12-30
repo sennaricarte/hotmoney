@@ -1,6 +1,6 @@
 ---
 title: "Renda Extra com o Celular: 5 Ideias que Você Precisa Conhecer"
-seoTitle: \"Renda extra com o celular: 5 ideias"
+seoTitle: "Renda extra com o celular: 5 ideias"
 description: "Você sabia que o seu celular pode ser uma fonte de renda extra? Isso mesmo!"
 pubDate: 2025-10-27
 cover: ../../assets/posts/renda-extra-com-o-celular/cover.jpg

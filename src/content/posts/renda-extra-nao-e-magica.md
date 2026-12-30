@@ -1,6 +1,6 @@
 ---
 title: "Renda Extra não é Mágica: Os 3 Maiores Erros que Você deve Evitar"
-seoTitle: \"Renda extra não é mágica: 3 erros para evitar"
+seoTitle: "Renda extra não é mágica: 3 erros para evitar"
 description: "Você já ouviu falar que é possível ganhar uma renda extra e transformar sua vida financeira?"
 pubDate: 2025-11-03
 cover: ../../assets/posts/renda-extra-nao-e-magica/cover.jpg

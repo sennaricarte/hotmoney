@@ -1,6 +1,6 @@
 ---
 title: "10 Formas de Fazer Renda Extra Usando o ChatGPT (e Outras IAs) em 2025"
-seoTitle: \"10 formas de renda extra com ChatGPT"
+seoTitle: "10 formas de renda extra com ChatGPT"
 description: "Nos últimos anos, a tecnologia tem avançado de maneira impressionante e as inteligências artificiais estão se tornando parte do nosso cotidiano."
 pubDate: 2025-11-24
 updatedDate: 2026-10-06

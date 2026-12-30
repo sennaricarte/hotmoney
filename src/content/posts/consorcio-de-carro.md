@@ -1,6 +1,6 @@
 ---
 title: "Consórcio de Carro: Saiba Como Comprar Sem Juros (e Sem Dor de Cabeça)"
-seoTitle: \"Consórcio de carro sem juros: como funciona"
+seoTitle: "Consórcio de carro sem juros: como funciona"
 description: "Ei, Julio Mesquita aqui. Se você chegou até esta página, tenho certeza de que está com um pé no acelerador para realizar um sonho: ter o seu carro..."
 pubDate: 2026-02-26
 cover: ../../assets/posts/consorcio-de-carro/cover.jpg

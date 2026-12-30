@@ -1,6 +1,6 @@
 ---
 title: "Móveis e Artigos de Decoração: Como Deixar sua Casa Incrível e Ainda Ganhar Dinheiro com Isso"
-seoTitle: \"Renda extra com móveis e decoração"
+seoTitle: "Renda extra com móveis e decoração"
 description: "Se você é como eu, sabe que não existe sensação melhor do que chegar em casa e sentir que cada cantinho tem a nossa cara."
 pubDate: 2026-03-23
 cover: ../../assets/posts/moveis-artigos-decoracao-renda-extra/cover.jpg

@@ -1,6 +1,6 @@
 ---
 title: "Como Sair das Dívidas em 2026: Guia Prático para Renegociar"
-seoTitle: \"Como sair das dívidas em 2026: passo a passo"
+seoTitle: "Como sair das dívidas em 2026: passo a passo"
 description: "Como sair das dívidas em 2026: priorize débitos, renegocie direto com o credor e veja quais programas Desenrola seguem abertos. Com fontes oficiais."
 pubDate: 2026-06-12
 updatedDate: 2026-12-29

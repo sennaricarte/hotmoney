@@ -1,6 +1,6 @@
 ---
 title: "Negócios Lucrativos com Pouco Investimento: Inicie o Seu Sonho!"
-seoTitle: \"Negócios lucrativos com pouco investimento"
+seoTitle: "Negócios lucrativos com pouco investimento"
 description: "Ah, o empreendedorismo! A liberdade de ser seu próprio chefe, de transformar uma paixão em lucro, de ter a flexibilidade de horários e a satisfação de..."
 pubDate: 2026-05-29
 cover: ../../assets/posts/negocios-lucrativos-pouco-investimento/cover.jpg

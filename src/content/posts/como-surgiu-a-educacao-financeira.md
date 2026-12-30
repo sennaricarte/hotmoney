@@ -7,13 +7,15 @@ coverAlt: "Ilustração sobre Como Surgiu a Educação Financeira e sua Importâ
 category: investimentos
 draft: false
 ---
+> **Divulgação de afiliado:** este artigo contém links de afiliado para a Hotmart. Se você comprar por um deles, o HotMoney pode receber uma comissão, sem custo adicional para você. Isso não muda o preço e não garante resultado financeiro.
+
 Você já parou para pensar em como a educação financeira pode transformar vidas? Em um mundo onde as decisões financeiras estão cada vez mais presentes no nosso dia a dia, entender o que é e como surgiu a educação financeira se tornou essencial. Desde o básico sobre orçamento até investimentos complexos, essa temática permeia diversas áreas da nossa vida.
 
 Neste artigo, vamos explorar as raízes históricas dessa disciplina tão relevante e descobrir como ela evoluiu ao longo dos séculos. Prepare-se para uma jornada fascinante pelo passado e presente da educação financeira!
 
 ## O que é História da Educação Financeira?
 
-A história da [educação financeira](https://go.hotmart.com/B102724075P) é como um grande livro, repleto de capítulos que revelam a evolução do conhecimento sobre dinheiro. Desde tempos antigos, as sociedades começaram a notar a importância de gerir recursos de forma consciente. A troca de bens e serviços foi o primeiro passo para compreendermos o valor das finanças.
+A história da <a href="https://go.hotmart.com/B102724075P" rel="sponsored noopener">educação financeira</a> é como um grande livro, repleto de capítulos que revelam a evolução do conhecimento sobre dinheiro. Desde tempos antigos, as sociedades começaram a notar a importância de gerir recursos de forma consciente. A troca de bens e serviços foi o primeiro passo para compreendermos o valor das finanças.
 Com o passar dos anos, surgiram instituições e práticas que ajudaram as pessoas a entender melhor suas finanças pessoais. Culturas diferentes adotaram abordagens variadas para ensinar sobre economia, mostrando que esse tema sempre esteve presente em nossas vidas.
 Na sociedade moderna, essa história se torna ainda mais relevante. Com o aumento das dívidas e do consumo desenfreado, compreender conceitos financeiros se tornou uma necessidade urgente. Assim, a educação financeira busca não apenas ensinar técnicas, mas também promover uma relação saudável com o dinheiro.
 
@@ -25,7 +27,7 @@ As origens da educação financeira remontam a tempos antigos, quando as civiliz
 Com o passar dos séculos, essa compreensão se aprofundou. No Renascimento, surgiram novas ideias sobre economia e gestão de bens. Filósofos como Adam Smith começaram a discutir conceitos que moldariam o pensamento econômico moderno.
 No entanto, foi somente no século 20 que a educação financeira começou a ser formalizada em escolas e instituições. A crescente complexidade das economias modernas exigiu uma abordagem mais estruturada para ensinar às pessoas como gerenciar suas finanças pessoais de maneira eficaz.
 
-[**Descubra como sair das dívidas e organizar suas finanças de verdade**](https://go.hotmart.com/B102724075P)
+<a href="https://go.hotmart.com/B102724075P" rel="sponsored noopener"><strong>Descubra como sair das dívidas e organizar suas finanças de verdade</strong></a>
 
 ## A evolução da Educação Financeira ao longo dos séculos
 

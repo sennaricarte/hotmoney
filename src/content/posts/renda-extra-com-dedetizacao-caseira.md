@@ -1,5 +1,6 @@
 ---
 title: "Renda Extra com Dedetização Caseira: O Guia para Vender Serviços de Controle de Pragas em Pequena Escala"
+seoTitle: "Renda extra com dedetização caseira"
 description: "Você já pensou em ganhar uma renda extra com algo que pode fazer em casa? A dedetização caseira é uma excelente oportunidade!"
 pubDate: 2025-11-11
 cover: ../../assets/posts/renda-extra-com-dedetizacao-caseira/cover.jpg

@@ -11,7 +11,7 @@ const description =
 const canonical = new URL('/busca', Astro.site).href;
 ---
 
-<BaseLayout title={title} description={description} canonical={canonical}>
+<BaseLayout title={title} description={description} canonical={canonical} robots="noindex, follow">
   <link slot="head" rel="stylesheet" href="/pagefind/pagefind-ui.css" />
 
   <section class="search-page container" aria-labelledby="search-heading">

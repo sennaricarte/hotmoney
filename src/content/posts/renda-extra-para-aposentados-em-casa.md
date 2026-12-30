@@ -1,5 +1,6 @@
 ---
 title: "Renda Extra para Aposentados em Casa: 8 Ideias Seguras e Práticas"
+seoTitle: "Renda extra para aposentados em casa: 8 ideias"
 description: "Aposentado em casa e quer complementar a renda? Conheça 8 formas realistas de ganhar dinheiro sem sair de casa, com baixo investimento e ritmo leve."
 pubDate: 2026-06-10
 cover: ../../assets/posts/renda-extra-para-aposentados-em-casa/cover.jpg

@@ -13,9 +13,10 @@ export const getStaticPaths = (async ({ paginate }) => {
 const { page } = Astro.props;
 
 const isFirstPage = page.currentPage === 1;
-const title = isFirstPage ? 'Blog' : `Blog — Página ${page.currentPage}`;
-const description =
-  'Todos os artigos do Hotmoney sobre renda extra: serviços, internet, IA e investimentos para ganhar mais no Brasil.';
+const title = isFirstPage ? 'Blog' : `Blog: página ${page.currentPage}`;
+const description = isFirstPage
+  ? 'Todos os artigos do Hotmoney sobre renda extra: serviços, internet, IA e investimentos para ganhar mais no Brasil.'
+  : `Página ${page.currentPage} dos artigos do Hotmoney sobre renda extra: serviços, internet, IA e investimentos para ganhar mais no Brasil.`;
 const canonical = new URL(page.url.current, Astro.site).href;
 const prevUrl = page.url.prev ? new URL(page.url.prev, Astro.site).href : undefined;
 const nextUrl = page.url.next ? new URL(page.url.next, Astro.site).href : undefined;
@@ -31,7 +32,7 @@ const nextUrl = page.url.next ? new URL(page.url.next, Astro.site).href : undefi
 
   <section class="blog container" aria-labelledby="blog-heading">
     <header class="blog__header">
-      <h1 id="blog-heading" class="blog__title">{isFirstPage ? 'Blog' : `Blog — Página ${page.currentPage}`}</h1>
+      <h1 id="blog-heading" class="blog__title">{isFirstPage ? 'Blog' : `Blog: página ${page.currentPage}`}</h1>
       <p class="blog__description">{description}</p>
     </header>
 

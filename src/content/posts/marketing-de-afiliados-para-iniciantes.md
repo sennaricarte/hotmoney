@@ -1,5 +1,6 @@
 ---
 title: "Marketing de Afiliados para Iniciantes: Como Funciona e Por Onde Começar"
+seoTitle: "Marketing de afiliados para iniciantes"
 description: "O marketing de afiliados é uma das formas mais acessíveis e eficazes para quem deseja ganhar dinheiro online."
 pubDate: 2025-10-13
 cover: ../../assets/posts/marketing-de-afiliados-para-iniciantes/cover.jpg

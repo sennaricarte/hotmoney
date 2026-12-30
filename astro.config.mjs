@@ -9,7 +9,6 @@ import { SITEMAP_EXCLUDED_PATHS } from './src/data/content-hubs.ts';
 import { buildPostLastmodMap } from './src/plugins/sitemap-lastmod.mjs';
 
 const postLastmod = buildPostLastmodMap();
-const buildDate = new Date().toISOString();
 
 // https://astro.build/config
 export default defineConfig({
@@ -41,7 +40,14 @@ export default defineConfig({
       },
       serialize(item) {
         const pathname = new URL(item.url).pathname;
-        item.lastmod = postLastmod.get(pathname) ?? buildDate;
+        const lastmod = postLastmod.get(pathname);
+        // Só artigos têm data real de conteúdo. Páginas sem data ficam
+        // sem lastmod, em vez de anunciar a data de cada build.
+        if (lastmod) {
+          item.lastmod = lastmod;
+        } else {
+          delete item.lastmod;
+        }
         return item;
       },
     }),

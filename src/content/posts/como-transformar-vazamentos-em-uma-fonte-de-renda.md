@@ -1,5 +1,6 @@
 ---
 title: "Encanador: Como Transformar Vazamentos em Uma Fonte de Renda Extra Sólida e Altamente Lucrativa!"
+seoTitle: "Encanador: renda extra consertando vazamentos"
 description: "Olá, pessoal do HotMoney! Eu sou o Julio Mesquita, e se você está lendo este artigo, é porque tem sede de conhecimento..."
 pubDate: 2026-02-09
 cover: ../../assets/posts/como-transformar-vazamentos-em-uma-fonte-de-renda/cover.jpg

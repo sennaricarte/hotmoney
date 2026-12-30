@@ -1,5 +1,6 @@
 ---
 title: "Agência de Marketing: O Guia Completo para Escalar seu Negócio ou Criar sua Fonte de Renda Extra"
+seoTitle: "Agência de marketing: guia para começar"
 description: "Você já sentiu que o seu negócio está invisível na internet?"
 pubDate: 2026-02-23
 cover: ../../assets/posts/agencia-de-marketing-o-guia-completo-para-escalar-seu-negocio/cover.jpg

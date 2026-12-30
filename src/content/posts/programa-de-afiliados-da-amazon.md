@@ -1,5 +1,6 @@
 ---
 title: "Programa de Afiliados da Amazon: 5 Dicas Cruciais para Ter Sucesso"
+seoTitle: "Programa de afiliados da Amazon: 5 dicas"
 description: "Você já pensou em transformar suas paixões em uma fonte de renda? O programa de afiliados da Amazon pode ser a chave para isso!"
 pubDate: 2025-12-31
 cover: ../../assets/posts/programa-de-afiliados-da-amazon/cover.jpg

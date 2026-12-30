@@ -1,5 +1,6 @@
 ---
 title: "Renda Extra para Estudante Universitário Sem Sair de Casa"
+seoTitle: "Renda extra para estudante universitário"
 description: "Universitário e precisa de renda extra sem sair de casa? Veja 10 ideias flexíveis, quanto dá para ganhar e como conciliar com a faculdade."
 pubDate: 2026-06-12
 updatedDate: 2026-10-06

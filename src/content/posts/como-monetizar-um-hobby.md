@@ -1,5 +1,6 @@
 ---
 title: "Como Monetizar um Hobby: Guia Prático para Gerar Renda Extra"
+seoTitle: "Como monetizar um hobby e gerar renda extra"
 description: "Como monetizar um hobby: validar demanda, precificar, escolher canais de venda e formalizar quando crescer. Guia prático para transformar paixão em renda extra."
 pubDate: 2026-05-19
 updatedDate: 2026-06-12

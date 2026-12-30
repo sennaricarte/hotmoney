@@ -1,5 +1,6 @@
 ---
 title: "Minha Loja Caedu: Como Ganhar Dinheiro Promovendo Produtos!"
+seoTitle: "Minha Loja Caedu: como funciona e como vender"
 description: "Você já imaginou ganhar dinheiro promovendo produtos que você ama? Com o Programa de Afiliados Caedu, essa ideia se torna realidade!"
 pubDate: 2025-12-04
 cover: ../../assets/posts/minha-loja-caedu/cover.jpg

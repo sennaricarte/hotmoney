@@ -43,6 +43,7 @@ export const EMPREENDEDORISMO_DIGITAL_HUB: ContentHub = {
     'como-abrir-mei',
     'como-vender-no-mercado-livre',
     'como-vender-ebook-na-hotmart-do-zero',
+    'direito-trabalhista-primeiro-funcionario',
   ]),
 };
 

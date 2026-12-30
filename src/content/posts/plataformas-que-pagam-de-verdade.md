@@ -40,7 +40,6 @@ O **Swagbucks** é uma das plataformas mais conhecidas e populares para ganhar d
 -   **Potencial de ganho:** Baixo a moderado, dependendo da sua dedicação. É mais para complementar a renda do que para substituí-la.
 -   **Dica HotMoney:** Priorize as pesquisas, pois elas geralmente oferecem os melhores pagamentos por tempo.
 
-image\_search\_terms: (online survey, person earning money online)
 
 #### LifePoints
 
@@ -86,7 +85,6 @@ Diferente do Upwork, o **Fiverr** funciona com o conceito de “gigs” (serviç
 -   **Potencial de ganho:** Médio a alto. Aumenta com a quantidade e qualidade dos seus gigs e com as avaliações.
 -   **Dica HotMoney:** Crie gigs variados, ofereça pacotes e tente ser criativo para se destacar da concorrência.
 
-image\_search\_terms: (freelance designer, remote work laptop)
 
 #### Workana
 
